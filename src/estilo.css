@@ -1,0 +1,56 @@
+body {
+      background-color: #FFF0F5;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+
+ }
+
+
+ .container{
+     background-color:HotPink;
+     padding; 30px;
+     border-radius: 10px;
+     width: 300px;
+     text-align: center;
+     color:LavenderBlush
+
+
+ }
+input, button {
+width:90%;
+padding: 8px;
+margin: 10px 0;
+
+}
+
+.card {
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 12px;
+    padding: 20px;
+    text-align:center;
+
+}
+.card:hover{
+    transform: scale(1.10);
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
